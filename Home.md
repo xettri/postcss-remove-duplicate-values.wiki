@@ -9,7 +9,7 @@
 
 ## 📚 Related Links
 
-- **Main Documentation**: [README.md](../README.md)
+- **Main Documentation**: [README.md](https://github.com/xettri/postcss-remove-duplicate-values#readme)
 - **GitHub Repository**: [https://github.com/xettri/postcss-remove-duplicate-values](https://github.com/xettri/postcss-remove-duplicate-values)
 - **NPM Package**: [postcss-remove-duplicate-values](https://www.npmjs.com/package/postcss-remove-duplicate-values)
 - **Codecov Dashboard**: [https://app.codecov.io/github/xettri/postcss-remove-duplicate-values](https://app.codecov.io/github/xettri/postcss-remove-duplicate-values)
